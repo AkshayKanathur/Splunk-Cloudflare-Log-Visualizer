@@ -110,13 +110,11 @@ index="cloudflare_sample_haxcamp"
 
 ## 🖼 Screenshots
 
-(Add your screenshots here)
+**Dashboard Overview**
+<img width="1920" height="1020" alt="Screenshot 2025-11-23 133708" src="https://github.com/user-attachments/assets/2cf16b14-43f0-4e17-b4be-8acf7587bc09" />
 
-![Dashboard Overview](<img width="1920" height="1020" alt="Screenshot 2025-11-23 133708" src="https://github.com/user-attachments/assets/2cf16b14-43f0-4e17-b4be-8acf7587bc09" />
-)
-
-![Geo Traffic Map](<img width="1920" height="1020" alt="Screenshot 2025-11-23 135158" src="https://github.com/user-attachments/assets/16dbcb92-3cfb-40c5-a3cb-393b56cd2ff1" />
-)
+**Geo Traffic Map**
+<img width="1920" height="1020" alt="Screenshot 2025-11-23 135158" src="https://github.com/user-attachments/assets/16dbcb92-3cfb-40c5-a3cb-393b56cd2ff1" />
 
 ---
 
